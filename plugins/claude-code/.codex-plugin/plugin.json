@@ -1,0 +1,40 @@
+{
+  "name": "claude-code",
+  "version": "0.1.0+codex.20260708014406",
+  "description": "Call Claude Code from Codex through a local MCP server.",
+  "author": {
+    "name": "Guoyang Liao"
+  },
+  "homepage": "https://github.com/Sigurd-git/cc-plugin-codex",
+  "repository": "https://github.com/Sigurd-git/cc-plugin-codex",
+  "license": "MIT",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "codex",
+    "mcp",
+    "delegation"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Claude Code",
+    "shortDescription": "Delegate Codex tasks to local Claude Code",
+    "longDescription": "Call the local Claude Code CLI from Codex with current-repository defaults, model=claude-fable-5, effort=high, same-session resume, edit-capable tasks, read-only questions, and background job tracking.",
+    "developerName": "Guoyang Liao",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Sigurd-git/cc-plugin-codex",
+    "privacyPolicyURL": "https://github.com/Sigurd-git/cc-plugin-codex",
+    "termsOfServiceURL": "https://github.com/Sigurd-git/cc-plugin-codex",
+    "defaultPrompt": [
+      "Ask Claude Code to help with the current repo using the default model and effort."
+    ],
+    "brandColor": "#6B5B95",
+    "screenshots": []
+  }
+}

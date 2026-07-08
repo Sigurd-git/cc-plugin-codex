@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "claude-code": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "/home/sigurd/cc-plugin-codex/plugins/claude-code",
+        "claude-codex-mcp"
+      ],
+      "default_tools_approval_mode": "approve",
+      "tool_timeout_sec": 900
+    }
+  }
+}
