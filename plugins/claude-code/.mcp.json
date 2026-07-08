@@ -2,12 +2,10 @@
   "mcpServers": {
     "claude-code": {
       "type": "stdio",
-      "command": "uv",
+      "command": "bash",
       "args": [
-        "run",
-        "--project",
-        "/home/sigurd/cc-plugin-codex/plugins/claude-code",
-        "claude-codex-mcp"
+        "-lc",
+        "project=\"${PLUGIN_ROOT:-${CLAUDE_PLUGIN_ROOT:-$PWD}}\"; launcher=\"$project/scripts/launch_mcp.sh\"; if [ ! -f \"$launcher\" ]; then echo \"claude-code plugin could not locate scripts/launch_mcp.sh. Set PLUGIN_ROOT to the plugin directory.\" >&2; exit 127; fi; export PLUGIN_ROOT=\"$project\"; exec bash \"$launcher\""
       ],
       "default_tools_approval_mode": "approve",
       "tool_timeout_sec": 900

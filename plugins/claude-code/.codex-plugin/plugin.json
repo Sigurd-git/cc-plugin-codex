@@ -1,6 +1,6 @@
 {
   "name": "claude-code",
-  "version": "0.1.0+codex.20260708014406",
+  "version": "0.1.0+codex.20260708031258",
   "description": "Call Claude Code from Codex through a local MCP server.",
   "author": {
     "name": "Guoyang Liao"
